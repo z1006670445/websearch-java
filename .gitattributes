@@ -1,0 +1,7 @@
+# 统一换行符，避免 Windows contribut 把整仓库变成 CRLF
+* text=auto eol=lf
+
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+*.jar  binary
+*.class binary

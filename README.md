@@ -51,6 +51,13 @@ javac -encoding UTF-8 -d out $(find src -name '*.java')
 java -cp out io.github.z1006670445.websearch.demo.Demo "金蝶苍穹 BCM 合并报表"
 ```
 
+Windows（PowerShell，没有 `find`）：
+
+```powershell
+javac -encoding UTF-8 -d out (Get-ChildItem -Recurse -Filter *.java src | ForEach-Object FullName)
+java -cp out io.github.z1006670445.websearch.demo.Demo "金蝶苍穹 BCM 合并报表"
+```
+
 ### 方式二：Maven
 
 ```xml
